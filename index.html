@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — ListApp</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --border: #e0e0e0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --text: #f0f0f0;
+        --muted: #aaaaaa;
+        --border: #2a2a2a;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 2.5rem;
+    }
+    .lang-btn {
+      padding: 6px 16px;
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      background: transparent;
+      color: var(--text);
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .15s;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .content { display: none; }
+    .content.active { display: block; }
+    h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: 0.4rem; }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 2rem; }
+    h2 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.5rem; }
+    p { color: var(--muted); margin-bottom: 0.75rem; }
+    a { color: var(--accent); }
+    hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('es')">Español</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ESPAÑOL -->
+  <div id="es" class="content active">
+    <h1>Política de Privacidad</h1>
+    <p class="updated">Última actualización: junio de 2025</p>
+
+    <h2>1. Información que recopilamos</h2>
+    <p>Esta aplicación <strong>no recopila, almacena ni transmite ningún dato personal</strong>. Toda la información que introduces (listas, filas, columnas, configuraciones) se guarda exclusivamente en tu dispositivo mediante una base de datos local (SQLite) y nunca sale del mismo.</p>
+
+    <h2>2. Permisos del dispositivo</h2>
+    <p>La aplicación no solicita acceso a la cámara, micrófono, ubicación, contactos, archivos del sistema ni ningún otro permiso sensible. Los widgets de pantalla de inicio acceden únicamente a los datos locales de la app para mostrarlos en pantalla.</p>
+
+    <h2>3. Servicios de terceros</h2>
+    <p>La versión gratuita no utiliza ningún servicio de terceros. La versión Pro utiliza <strong>Google Play Billing</strong> para gestionar la compra única en la plataforma; el pago es procesado íntegramente por Google y esta app no recibe ni almacena datos de pago.</p>
+
+    <h2>4. Analítica y publicidad</h2>
+    <p>La aplicación no contiene anuncios ni herramientas de analítica o seguimiento de ningún tipo.</p>
+
+    <h2>5. Menores de edad</h2>
+    <p>Esta aplicación no está dirigida específicamente a menores de 13 años y no recopila conscientemente información de menores.</p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>Cualquier actualización de esta política se publicará en esta misma página. El uso continuado de la aplicación tras un cambio implica la aceptación de la nueva versión.</p>
+
+    <h2>7. Contacto</h2>
+    <p>Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en: <a href="mailto:luis.gom.be@gmail.com">luis.gom.be@gmail.com</a></p>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="en" class="content">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: June 2025</p>
+
+    <h2>1. Information we collect</h2>
+    <p>This application <strong>does not collect, store, or transmit any personal data</strong>. All information you enter (lists, rows, columns, settings) is saved exclusively on your device using a local database (SQLite) and never leaves it.</p>
+
+    <h2>2. Device permissions</h2>
+    <p>The app does not request access to the camera, microphone, location, contacts, system files, or any other sensitive permissions. Home screen widgets only access the app's local data to display it on screen.</p>
+
+    <h2>3. Third-party services</h2>
+    <p>The free version uses no third-party services. The Pro version uses <strong>Google Play Billing</strong> to handle the one-time purchase; payment is processed entirely by Google and this app does not receive or store any payment data.</p>
+
+    <h2>4. Analytics and advertising</h2>
+    <p>The application contains no ads and no analytics or tracking tools of any kind.</p>
+
+    <h2>5. Children</h2>
+    <p>This application is not specifically directed at children under 13 and does not knowingly collect information from minors.</p>
+
+    <h2>6. Changes to this policy</h2>
+    <p>Any updates to this policy will be published on this page. Continued use of the application after a change constitutes acceptance of the updated version.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have questions about this privacy policy, you can contact us at: <a href="mailto:luis.gom.be@gmail.com">luis.gom.be@gmail.com</a></p>
+  </div>
+
+</div>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
