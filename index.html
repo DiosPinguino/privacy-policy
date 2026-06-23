@@ -55,6 +55,7 @@
     h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: 0.4rem; }
     .updated { font-size: 13px; color: var(--muted); margin-bottom: 2rem; }
     h2 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.5rem; }
+    h3 { font-size: 0.95rem; font-weight: 600; margin: 1rem 0 0.4rem; color: var(--text); }
     p { color: var(--muted); margin-bottom: 0.75rem; }
     a { color: var(--accent); }
     hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
@@ -71,25 +72,39 @@
   <!-- ESPAÑOL -->
   <div id="es" class="content active">
     <h1>Política de Privacidad</h1>
-    <p class="updated">Última actualización: junio de 2025</p>
+    <p class="updated">Última actualización: junio de 2026</p>
 
     <h2>1. Información que recopilamos</h2>
-    <p>Esta aplicación <strong>no recopila, almacena ni transmite ningún dato personal</strong>. Toda la información que introduces (listas, filas, columnas, configuraciones) se guarda exclusivamente en tu dispositivo mediante una base de datos local (SQLite) y nunca sale del mismo.</p>
+    <p>Esta aplicación no requiere registro ni recopila datos personales identificables (nombre, correo, contactos, ubicación, etc.). Toda la información que introduces (listas, filas, columnas, configuraciones) se guarda <strong>exclusivamente en tu dispositivo</strong> mediante una base de datos local (SQLite) y nunca sale del mismo.</p>
+    <p>Para mantener la aplicación estable y para entender qué funcionalidades se utilizan, usamos dos servicios anónimos de Google Firebase descritos en el apartado 3. Esos servicios <strong>no acceden al contenido de tus listas</strong>.</p>
 
     <h2>2. Permisos del dispositivo</h2>
     <p>La aplicación no solicita acceso a la cámara, micrófono, ubicación, contactos, archivos del sistema ni ningún otro permiso sensible. Los widgets de pantalla de inicio acceden únicamente a los datos locales de la app para mostrarlos en pantalla.</p>
 
     <h2>3. Servicios de terceros</h2>
-    <p>La versión gratuita no utiliza ningún servicio de terceros. La versión Pro utiliza <strong>Google Play Billing</strong> para gestionar la compra única en la plataforma; el pago es procesado íntegramente por Google y esta app no recibe ni almacena datos de pago.</p>
+    <p>Los siguientes servicios procesan datos por cuenta nuestra:</p>
 
-    <h2>4. Analítica y publicidad</h2>
-    <p>La aplicación no contiene anuncios ni herramientas de analítica o seguimiento de ningún tipo.</p>
+    <h3>3.1 Google Play Billing</h3>
+    <p>La versión Pro se compra mediante Google Play Billing. El pago es procesado íntegramente por Google y esta app no recibe ni almacena datos de pago. Solo recibimos una señal de que la compra se ha completado para desbloquear las funciones Pro en tu dispositivo.</p>
+
+    <h3>3.2 Firebase Crashlytics</h3>
+    <p>Recopila información sobre fallos (crashes) y errores no fatales para que podamos identificarlos y arreglarlos. Los datos enviados son: modelo del dispositivo, versión del sistema operativo, versión de la aplicación, un identificador de instalación generado aleatoriamente, la traza del error y la fecha y hora. <strong>No contiene ninguna de tus listas, columnas, filas ni preferencias.</strong> Los datos de fallos se conservan hasta 90 días.</p>
+
+    <h3>3.3 Firebase Analytics</h3>
+    <p>Recopila eventos de interacción anónimos (por ejemplo: "lista creada", "pantalla Pro abierta") junto con el idioma del dispositivo, país, versión de la aplicación y un identificador de instalación generado aleatoriamente. <strong>No recopila tu nombre, correo, contactos, ubicación precisa, identificador publicitario ni el contenido de tus listas.</strong> Lo usamos para entender qué funciones se usan realmente y mejorar la aplicación. Los datos se conservan hasta 14 meses y después Google los elimina automáticamente.</p>
+
+    <p>El tratamiento de estos datos por parte de Google se rige por su política de privacidad: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+
+    <h2>4. Publicidad y cómo oponerse</h2>
+    <p>La aplicación <strong>no contiene publicidad de ningún tipo</strong>, ni propia ni de terceros. Los datos anónimos descritos en el apartado 3 se usan únicamente para mejorar la aplicación, nunca para publicidad personalizada ni perfilado.</p>
+    <p>Puedes oponerte al envío de telemetría anónima en cualquier momento:</p>
+    <p>– En Android: <em>Ajustes → Google → Anuncios → Eliminar ID de publicidad</em> o <em>Desactivar personalización de anuncios</em>.<br>– Desinstalando la aplicación cesa toda recopilación.</p>
 
     <h2>5. Menores de edad</h2>
     <p>Esta aplicación no está dirigida específicamente a menores de 13 años y no recopila conscientemente información de menores.</p>
 
     <h2>6. Cambios en esta política</h2>
-    <p>Cualquier actualización de esta política se publicará en esta misma página. El uso continuado de la aplicación tras un cambio implica la aceptación de la nueva versión.</p>
+    <p>Cualquier actualización de esta política se publicará en esta misma página y la fecha "Última actualización" del encabezado reflejará la revisión más reciente. El uso continuado de la aplicación tras un cambio implica la aceptación de la nueva versión.</p>
 
     <h2>7. Contacto</h2>
     <p>Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en: <a href="mailto:penguingodproductions.support@gmail.com">penguingodproductions.support@gmail.com</a></p>
@@ -98,25 +113,39 @@
   <!-- ENGLISH -->
   <div id="en" class="content">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: June 2025</p>
+    <p class="updated">Last updated: June 2026</p>
 
     <h2>1. Information we collect</h2>
-    <p>This application <strong>does not collect, store, or transmit any personal data</strong>. All information you enter (lists, rows, columns, settings) is saved exclusively on your device using a local database (SQLite) and never leaves it.</p>
+    <p>This application does not require an account and does not collect any personally identifiable information (name, email, contacts, location, etc.). All information you enter (lists, rows, columns, settings) is saved <strong>exclusively on your device</strong> using a local database (SQLite) and never leaves it.</p>
+    <p>To keep the application stable and to understand which features are used, we use two anonymous Google Firebase services described in section 3. Those services <strong>do not access the content of your lists</strong>.</p>
 
     <h2>2. Device permissions</h2>
     <p>The app does not request access to the camera, microphone, location, contacts, system files, or any other sensitive permissions. Home screen widgets only access the app's local data to display it on screen.</p>
 
     <h2>3. Third-party services</h2>
-    <p>The free version uses no third-party services. The Pro version uses <strong>Google Play Billing</strong> to handle the one-time purchase; payment is processed entirely by Google and this app does not receive or store any payment data.</p>
+    <p>The following services process data on our behalf:</p>
 
-    <h2>4. Analytics and advertising</h2>
-    <p>The application contains no ads and no analytics or tracking tools of any kind.</p>
+    <h3>3.1 Google Play Billing</h3>
+    <p>The Pro version is purchased through Google Play Billing. Payment is processed entirely by Google and this app does not receive or store any payment data. We only receive a signal that the purchase was completed in order to unlock Pro features on your device.</p>
+
+    <h3>3.2 Firebase Crashlytics</h3>
+    <p>Collects information about crashes and non-fatal errors so we can identify and fix them. The data sent includes: device model, OS version, App version, a randomly generated installation ID, the stack trace of the error and the timestamp. <strong>It does not contain any of your lists, columns, rows or preferences.</strong> Crash data is retained for up to 90 days.</p>
+
+    <h3>3.3 Firebase Analytics</h3>
+    <p>Collects anonymous interaction events (e.g. "list created", "Pro screen opened") together with device language, country, App version, and a randomly generated installation ID. <strong>It does not collect your name, email, contacts, precise location, advertising ID, or your list content.</strong> We use it to understand which features are actually used and to improve the App. The data is retained for up to 14 months and is then automatically deleted by Google.</p>
+
+    <p>Google's processing of this data is governed by Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+
+    <h2>4. Advertising and opt-out</h2>
+    <p>The application <strong>contains no advertising of any kind</strong>, neither first-party nor third-party. The anonymous data described in section 3 is used solely to improve the App, never for personalized advertising or profiling.</p>
+    <p>You can opt out of anonymous telemetry at any time:</p>
+    <p>– On Android: <em>Settings → Google → Ads → Delete advertising ID</em> or <em>Opt out of Ads Personalization</em>.<br>– Uninstalling the App stops any further data collection.</p>
 
     <h2>5. Children</h2>
     <p>This application is not specifically directed at children under 13 and does not knowingly collect information from minors.</p>
 
     <h2>6. Changes to this policy</h2>
-    <p>Any updates to this policy will be published on this page. Continued use of the application after a change constitutes acceptance of the updated version.</p>
+    <p>Any updates to this policy will be published on this same page and the "Last updated" date at the top will reflect the most recent revision. Continued use of the application after a change constitutes acceptance of the updated version.</p>
 
     <h2>7. Contact</h2>
     <p>If you have questions about this privacy policy, you can contact us at: <a href="mailto:penguingodproductions.support@gmail.com">penguingodproductions.support@gmail.com</a></p>
